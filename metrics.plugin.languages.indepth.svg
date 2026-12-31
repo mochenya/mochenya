@@ -16,16 +16,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 21.9mb of code in 1127 edited files across 272 commits</small>
+                <small>estimation from 22mb of code in 1184 edited files across 276 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="268.52129723514446" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="268.52129723514446" y="0" width="83.37348796239212" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="351.8947851975366" y="0" width="65.55514783700173" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="417.44993303453833" y="0" width="42.550066965461724" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="255.51302968123477" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="255.51302968123477" y="0" width="79.33453593331815" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="334.84756561455293" y="0" width="62.77304545986256" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="397.62061107441554" y="0" width="62.37938892558451" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -44,13 +44,13 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#00ADD8" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                JavaScript
+                                Go
                             </div>
                             <small>
-                                <div>4.05k lines</div>
-                                <div>154 kB</div>
+                                <div>4.61k lines</div>
+                                <div>155 kB</div>
                             </small>
                         </div>
                     </section>
@@ -70,13 +70,13 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#A97BFF" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Kotlin
+                                JavaScript
                             </div>
                             <small>
-                                <div>3.20k lines</div>
-                                <div>100 kB</div>
+                                <div>4.05k lines</div>
+                                <div>154 kB</div>
                             </small>
                         </div>
                     </section>
